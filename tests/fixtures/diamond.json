@@ -1,0 +1,69 @@
+{
+ "/nix/store/60v6pg16vydpysypp85qjjimczr0032f-base-1.0": {
+  "ca": null,
+  "closureSize": 8000,
+  "deriver": "/nix/store/n8bl8icm54gj5yqxpvbs0is58iv24g42-base.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 8000,
+  "references": [
+   "/nix/store/60v6pg16vydpysypp85qjjimczr0032f-base-1.0"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/6gjq3q05ajii7f4xqfivr3q0f9qdykxd-private-1.0": {
+  "ca": null,
+  "closureSize": 12000,
+  "deriver": "/nix/store/yz7fkqjrn98qrci2r09ckdfv0l6vv0j6-private.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 4000,
+  "references": [
+   "/nix/store/60v6pg16vydpysypp85qjjimczr0032f-base-1.0"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/6kmp3dwlc294djqnr9zc0yd3fjnivsqj-app-env-1.0": {
+  "ca": null,
+  "closureSize": 15100,
+  "deriver": "/nix/store/cbfr3ps02x39s0m07r3liz76k8c4m48w-env.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 100,
+  "references": [
+   "/nix/store/a4nn5zz83ackmwgn47s7x856cb4fs1m1-right-1.0",
+   "/nix/store/wg8br7nxgrl73iipx2cl5x0vhnir4mhw-left-1.0"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/a4nn5zz83ackmwgn47s7x856cb4fs1m1-right-1.0": {
+  "ca": null,
+  "closureSize": 14000,
+  "deriver": "/nix/store/a9pbjnmjigjb8dw4dg40pxkrg6q2ab07-right.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 2000,
+  "references": [
+   "/nix/store/60v6pg16vydpysypp85qjjimczr0032f-base-1.0",
+   "/nix/store/6gjq3q05ajii7f4xqfivr3q0f9qdykxd-private-1.0"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/wg8br7nxgrl73iipx2cl5x0vhnir4mhw-left-1.0": {
+  "ca": null,
+  "closureSize": 9000,
+  "deriver": "/nix/store/gmhpc2d9y0wjjx307qm4kqwm475jrlig-left.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 1000,
+  "references": [
+   "/nix/store/60v6pg16vydpysypp85qjjimczr0032f-base-1.0"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ }
+}

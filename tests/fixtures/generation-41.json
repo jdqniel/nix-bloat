@@ -1,0 +1,524 @@
+{
+ "/nix/store/21kgn3rpfl2zdabkfmahkvvz27vsqgqh-openssl-3.6.0": {
+  "ca": null,
+  "closureSize": 7025456,
+  "deriver": "/nix/store/hzssvsgy1vc4bf93d1bnnc2wd05603rp-openssl.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 7025456,
+  "references": [
+   "/nix/store/21kgn3rpfl2zdabkfmahkvvz27vsqgqh-openssl-3.6.0"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/3rb6l977xrvash2417j7dlfy6qah9jk3-jq-1.8.1-man": {
+  "ca": null,
+  "closureSize": 31456,
+  "deriver": "/nix/store/gi3pyralpxfj5zj9xha345wmhzvpacpf-jq-1.8.1.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 31456,
+  "references": [],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/3rbkhhmswaxi1sdsbwnrgfizsjcihkf2-rustc-1.91.0": {
+  "ca": null,
+  "closureSize": 922704904,
+  "deriver": "/nix/store/0a8d1ra7w233zfk33a0kjl8bzkj1ilaq-rustc-1.91.0.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 333866592,
+  "references": [
+   "/nix/store/5rqhk82kj97z80vr0a712gjy0s8pwya7-zlib-1.3.1",
+   "/nix/store/88k5mmyzbi3c8s4hwk2apddkcvl67cmi-clang-wrapper-21.1.2",
+   "/nix/store/g8rcnnw1x3jckhw5swhg50qaqynxlnav-llvm-21.1.2-lib"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/5rqhk82kj97z80vr0a712gjy0s8pwya7-zlib-1.3.1": {
+  "ca": null,
+  "closureSize": 419424,
+  "deriver": "/nix/store/6sc16iqzfynb9hd5z3f4d00j3rjz4gv0-zlib-1.3.1.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 419424,
+  "references": [],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/6bsa6y49y43rfvwmc0y17sk0v4bi7yzh-curl-8.16.0": {
+  "ca": null,
+  "closureSize": 11010032,
+  "deriver": "/nix/store/9y875x19xl5q7iw4s9gnp3k7hjb9b04i-curl-8.16.0.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 3565152,
+  "references": [
+   "/nix/store/21kgn3rpfl2zdabkfmahkvvz27vsqgqh-openssl-3.6.0",
+   "/nix/store/5rqhk82kj97z80vr0a712gjy0s8pwya7-zlib-1.3.1"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/6pp2az0zbdvxnrb2sq8g82l7a9hi7yg4-python3-3.13.9": {
+  "ca": null,
+  "closureSize": 134322552,
+  "deriver": "/nix/store/5pykzf9afjjblk96jc56vawx00s9g6md-python3-3.13.9.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 117859936,
+  "references": [
+   "/nix/store/21kgn3rpfl2zdabkfmahkvvz27vsqgqh-openssl-3.6.0",
+   "/nix/store/5rqhk82kj97z80vr0a712gjy0s8pwya7-zlib-1.3.1",
+   "/nix/store/6pp2az0zbdvxnrb2sq8g82l7a9hi7yg4-python3-3.13.9",
+   "/nix/store/9csy00pd2cf3kjhr9bn56rr5mwfznbza-sqlite-3.50.4",
+   "/nix/store/blbbdzlny5j42vgpq3xl9bzhmpfdilg9-ncurses-6.5",
+   "/nix/store/rmg0frwnljb4d2m71l717i1mvaydl9d2-bash-5.3p3"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/7hlkbn1cipmp3abznb0zrlzgs961i67s-launchd": {
+  "ca": null,
+  "closureSize": 4930504,
+  "deriver": "/nix/store/aywhrx0k001c7w8ph76ry080cr8w8kir-launchd.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 1296,
+  "references": [
+   "/nix/store/91id7lhdl09zr9ihxx52f26blhhchghr-nix-daemon.plist"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/88k5mmyzbi3c8s4hwk2apddkcvl67cmi-clang-wrapper-21.1.2": {
+  "ca": null,
+  "closureSize": 588838312,
+  "deriver": "/nix/store/ny2qgibmmg6n6q4y4s8ffyvamvqp7zv9-clang-wrapper-21.1.2.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 62912,
+  "references": [
+   "/nix/store/lfq3n29sr7g29jpjqrlbxfd73naay3si-clang-21.1.2-lib",
+   "/nix/store/rmg0frwnljb4d2m71l717i1mvaydl9d2-bash-5.3p3"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/8ylsf7jyikplzn83y8762hxinfk9vafw-ffmpeg-7.1.1-lib": {
+  "ca": null,
+  "closureSize": 58091088,
+  "deriver": "/nix/store/397xj7dxbmldghwrd7l096yqz4mkmzak-ffmpeg-7.1.1.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 25480392,
+  "references": [
+   "/nix/store/21kgn3rpfl2zdabkfmahkvvz27vsqgqh-openssl-3.6.0",
+   "/nix/store/5rqhk82kj97z80vr0a712gjy0s8pwya7-zlib-1.3.1",
+   "/nix/store/9an9r0vd9h57mpj7zf4vpcif6633m20x-x265-4.1",
+   "/nix/store/k5wj2j6k4jlw1mm2prdwsqzsy24k5nrj-libaom-3.12.1"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/91id7lhdl09zr9ihxx52f26blhhchghr-nix-daemon.plist": {
+  "ca": null,
+  "closureSize": 4929208,
+  "deriver": "/nix/store/y7b9w6vvp33nykqscqiy6chyh5672q25-nix-daemon.plist.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 912,
+  "references": [
+   "/nix/store/rmg0frwnljb4d2m71l717i1mvaydl9d2-bash-5.3p3"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/9an9r0vd9h57mpj7zf4vpcif6633m20x-x265-4.1": {
+  "ca": null,
+  "closureSize": 14889776,
+  "deriver": "/nix/store/xbwvfjp81v5hw502m3dw53hk9a217rf8-x265-4.1.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 14889776,
+  "references": [],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/9csy00pd2cf3kjhr9bn56rr5mwfznbza-sqlite-3.50.4": {
+  "ca": null,
+  "closureSize": 2306856,
+  "deriver": "/nix/store/3s2p566y2sslh25r5k2s29kxb4qfd6xg-sqlite-3.50.4.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 1887432,
+  "references": [
+   "/nix/store/5rqhk82kj97z80vr0a712gjy0s8pwya7-zlib-1.3.1"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/b113v0c0qxp1j988d7ah664c49n8phg9-icu4c-76.1": {
+  "ca": null,
+  "closureSize": 40475032,
+  "deriver": "/nix/store/vzxrjs3nszyr8nkrp3wkaw3iizyvnyv3-icu4c-76.1.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 40475032,
+  "references": [],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/bddh92w0q5gg7dp6cpj37pwsm9hsfh2g-cargo-1.91.0": {
+  "ca": null,
+  "closureSize": 968632520,
+  "deriver": "/nix/store/4wjnig3csnwng072cm2lkqdw9qcxlsk3-cargo-1.91.0.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 35337008,
+  "references": [
+   "/nix/store/21kgn3rpfl2zdabkfmahkvvz27vsqgqh-openssl-3.6.0",
+   "/nix/store/3rbkhhmswaxi1sdsbwnrgfizsjcihkf2-rustc-1.91.0",
+   "/nix/store/6bsa6y49y43rfvwmc0y17sk0v4bi7yzh-curl-8.16.0"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/blbbdzlny5j42vgpq3xl9bzhmpfdilg9-ncurses-6.5": {
+  "ca": null,
+  "closureSize": 2202008,
+  "deriver": "/nix/store/4dq0ak41kaa8nsgif526cfzflr9vf6lg-ncurses-6.5.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 2202008,
+  "references": [
+   "/nix/store/blbbdzlny5j42vgpq3xl9bzhmpfdilg9-ncurses-6.5"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/bsmpxc22sl6llq9s99n2ag9fq1yladif-activation-user": {
+  "ca": null,
+  "closureSize": 1393884888,
+  "deriver": "/nix/store/ck2f0d9hfjlb3sxyiryhzq10y87b3vpj-activation-user.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 360,
+  "references": [
+   "/nix/store/rdzpxrmhmbyy7qg99g9n4738gsqj2xkn-home-manager-generation"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/bz31qq19kwchdvk6f6cszvn75zq8r5ny-darwin-system-25.11.a1b2c3d": {
+  "ca": null,
+  "closureSize": 3167012168,
+  "deriver": "/nix/store/k064sbw6jfjmgb6y8qnvq2bsfv14x936-darwin-system.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 113856,
+  "references": [
+   "/nix/store/7hlkbn1cipmp3abznb0zrlzgs961i67s-launchd",
+   "/nix/store/bsmpxc22sl6llq9s99n2ag9fq1yladif-activation-user",
+   "/nix/store/n4857hqg87l9gil9iiws0sk90q5066ry-system-path",
+   "/nix/store/p2mqbiwj50x5a96xsqa6kskznhafnx7n-etc",
+   "/nix/store/rmg0frwnljb4d2m71l717i1mvaydl9d2-bash-5.3p3"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/c639lzf6mvhzk8f3q2kmmf2iwbz0yg0j-git-2.51.2": {
+  "ca": null,
+  "closureSize": 252392192,
+  "deriver": "/nix/store/y8aqqlq7k0v8cmylcpgazzw0fp4yd0lf-git-2.51.2.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 50226784,
+  "references": [
+   "/nix/store/21kgn3rpfl2zdabkfmahkvvz27vsqgqh-openssl-3.6.0",
+   "/nix/store/6bsa6y49y43rfvwmc0y17sk0v4bi7yzh-curl-8.16.0",
+   "/nix/store/6pp2az0zbdvxnrb2sq8g82l7a9hi7yg4-python3-3.13.9",
+   "/nix/store/rk3w33lqhd23cvd8lm6kwal1n11vqyb7-perl-5.42.0",
+   "/nix/store/rmg0frwnljb4d2m71l717i1mvaydl9d2-bash-5.3p3",
+   "/nix/store/w457h91rdkv7rqblygqv3hi36gbcljp9-libiconv-109.100.2"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/dbpf1jxwng5xxzv6b22f6rpyfr8jql4l-ffmpeg-7.1.1-bin": {
+  "ca": null,
+  "closureSize": 59244520,
+  "deriver": "/nix/store/397xj7dxbmldghwrd7l096yqz4mkmzak-ffmpeg-7.1.1.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 1153432,
+  "references": [
+   "/nix/store/8ylsf7jyikplzn83y8762hxinfk9vafw-ffmpeg-7.1.1-lib"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/fqmyi0wr2rfzns52dkcx1fr9ljbcfdfs-texlive-2025": {
+  "ca": null,
+  "closureSize": 1497366496,
+  "deriver": "/nix/store/mci40c7jnrapbrsi42i7i5faa4ip2icc-texlive-2025.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 40265312,
+  "references": [
+   "/nix/store/b113v0c0qxp1j988d7ah664c49n8phg9-icu4c-76.1",
+   "/nix/store/fshpzzqqlqi3ws3xchrnnv0k8j6q4p3d-texlive-texmf-2025",
+   "/nix/store/rk3w33lqhd23cvd8lm6kwal1n11vqyb7-perl-5.42.0"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/fshpzzqqlqi3ws3xchrnnv0k8j6q4p3d-texlive-texmf-2025": {
+  "ca": null,
+  "closureSize": 1347000728,
+  "deriver": "/nix/store/bfzka619wd0imkx89zwx23a3j6n933zk-texmf.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 1347000728,
+  "references": [],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/g8rcnnw1x3jckhw5swhg50qaqynxlnav-llvm-21.1.2-lib": {
+  "ca": null,
+  "closureSize": 150994936,
+  "deriver": "/nix/store/mjxvc3lavczhgcmhrb5im0asvig8qky5-llvm-21.1.2.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 148373504,
+  "references": [
+   "/nix/store/5rqhk82kj97z80vr0a712gjy0s8pwya7-zlib-1.3.1",
+   "/nix/store/blbbdzlny5j42vgpq3xl9bzhmpfdilg9-ncurses-6.5"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/hhv9vsxfsc9mcgxc1v1jv1m2gys4jskw-oniguruma-6.9.10-lib": {
+  "ca": null,
+  "closureSize": 629144,
+  "deriver": "/nix/store/zrqqvlpgpdg1yr8qvfa6gzcqq8p6sdfc-oniguruma.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 629144,
+  "references": [],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/js6sw8qil044k95rfnhx3fh4k60s37cx-ripgrep-15.1.0": {
+  "ca": null,
+  "closureSize": 7864312,
+  "deriver": "/nix/store/pvhbllahnba7yyc1n1pnhvk6pi82l0ld-ripgrep-15.1.0.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 5872024,
+  "references": [
+   "/nix/store/w457h91rdkv7rqblygqv3hi36gbcljp9-libiconv-109.100.2"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/k5wj2j6k4jlw1mm2prdwsqzsy24k5nrj-libaom-3.12.1": {
+  "ca": null,
+  "closureSize": 10276040,
+  "deriver": "/nix/store/wi6vqvgym4qf70cl7ydid7swhfp6z5ny-libaom-3.12.1.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 10276040,
+  "references": [],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/klk33rpy12pi6jqi86744jiqmvpc05zg-awscli2-2.31.11": {
+  "ca": null,
+  "closureSize": 404750296,
+  "deriver": "/nix/store/knw861cfz07ap4r72vai9g3ir1cmhhzq-awscli2-2.31.11.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 145961776,
+  "references": [
+   "/nix/store/6pp2az0zbdvxnrb2sq8g82l7a9hi7yg4-python3-3.13.9",
+   "/nix/store/wc0qqipds9g6dhvislm9f6rdil8clzff-python3.13-botocore-1.40.49"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/lfq3n29sr7g29jpjqrlbxfd73naay3si-clang-21.1.2-lib": {
+  "ca": null,
+  "closureSize": 583847104,
+  "deriver": "/nix/store/47a29y6n8rcnr95skaid6ipcsy4ifkww-clang-21.1.2.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 432852168,
+  "references": [
+   "/nix/store/g8rcnnw1x3jckhw5swhg50qaqynxlnav-llvm-21.1.2-lib"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/n09ln26i6ryqb5lxr6lw0qnlzakmkl4h-nodejs-22.20.0": {
+  "ca": null,
+  "closureSize": 237607296,
+  "deriver": "/nix/store/sml3v52rb7cv41sh7clcb6r6xj2viqip-nodejs-22.20.0.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 184759088,
+  "references": [
+   "/nix/store/21kgn3rpfl2zdabkfmahkvvz27vsqgqh-openssl-3.6.0",
+   "/nix/store/5rqhk82kj97z80vr0a712gjy0s8pwya7-zlib-1.3.1",
+   "/nix/store/b113v0c0qxp1j988d7ah664c49n8phg9-icu4c-76.1",
+   "/nix/store/rmg0frwnljb4d2m71l717i1mvaydl9d2-bash-5.3p3"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/n4857hqg87l9gil9iiws0sk90q5066ry-system-path": {
+  "ca": null,
+  "closureSize": 1957240424,
+  "deriver": "/nix/store/lvf8wxr41inlh3j9vy4mmrh91k5zqm10-system-path.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 104856,
+  "references": [
+   "/nix/store/3rb6l977xrvash2417j7dlfy6qah9jk3-jq-1.8.1-man",
+   "/nix/store/6pp2az0zbdvxnrb2sq8g82l7a9hi7yg4-python3-3.13.9",
+   "/nix/store/c639lzf6mvhzk8f3q2kmmf2iwbz0yg0j-git-2.51.2",
+   "/nix/store/fqmyi0wr2rfzns52dkcx1fr9ljbcfdfs-texlive-2025",
+   "/nix/store/js6sw8qil044k95rfnhx3fh4k60s37cx-ripgrep-15.1.0",
+   "/nix/store/klk33rpy12pi6jqi86744jiqmvpc05zg-awscli2-2.31.11",
+   "/nix/store/wjkn7wq8yblxbwmwz5280mc0nxjiqplq-jq-1.8.1-bin"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/nz8hhl9ypzf7p8cdjrnvkla2g927xjl4-yt-dlp-2025.10.22": {
+  "ca": null,
+  "closureSize": 208666576,
+  "deriver": "/nix/store/scbc2m6x8mg2sl32akkfsj4dywyi1yx1-yt-dlp-2025.10.22.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 22544384,
+  "references": [
+   "/nix/store/6pp2az0zbdvxnrb2sq8g82l7a9hi7yg4-python3-3.13.9",
+   "/nix/store/dbpf1jxwng5xxzv6b22f6rpyfr8jql4l-ffmpeg-7.1.1-bin"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/p2mqbiwj50x5a96xsqa6kskznhafnx7n-etc": {
+  "ca": null,
+  "closureSize": 1957245976,
+  "deriver": "/nix/store/74rp7vdfr0g17yjhxq8w78xhgsx88rk6-etc.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 5552,
+  "references": [
+   "/nix/store/n4857hqg87l9gil9iiws0sk90q5066ry-system-path"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/rdzpxrmhmbyy7qg99g9n4738gsqj2xkn-home-manager-generation": {
+  "ca": null,
+  "closureSize": 1393884528,
+  "deriver": "/nix/store/civy4k888qjvpkm0k8ih0f2a5yvfcnih-home-manager-generation.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 2048,
+  "references": [
+   "/nix/store/rmg0frwnljb4d2m71l717i1mvaydl9d2-bash-5.3p3",
+   "/nix/store/s1i5v95pl9rd6vdzdccwh6i1lr7fsp3k-home-manager-path"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/rk3w33lqhd23cvd8lm6kwal1n11vqyb7-perl-5.42.0": {
+  "ca": null,
+  "closureSize": 69625424,
+  "deriver": "/nix/store/2sny6g84n7s5v0c38vgsgbvv71yfj49p-perl-5.42.0.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 64277704,
+  "references": [
+   "/nix/store/5rqhk82kj97z80vr0a712gjy0s8pwya7-zlib-1.3.1",
+   "/nix/store/rmg0frwnljb4d2m71l717i1mvaydl9d2-bash-5.3p3"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/rmg0frwnljb4d2m71l717i1mvaydl9d2-bash-5.3p3": {
+  "ca": null,
+  "closureSize": 4928296,
+  "deriver": "/nix/store/f20qriagha3sw99hyp9mw10f4p5i02rn-bash-5.3p3.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 2936008,
+  "references": [
+   "/nix/store/w457h91rdkv7rqblygqv3hi36gbcljp9-libiconv-109.100.2"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/s1i5v95pl9rd6vdzdccwh6i1lr7fsp3k-home-manager-path": {
+  "ca": null,
+  "closureSize": 1393882480,
+  "deriver": "/nix/store/98mv51byp9nqg3wdx0c1pv8ppm4f43cj-home-manager-path.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 52424,
+  "references": [
+   "/nix/store/3rbkhhmswaxi1sdsbwnrgfizsjcihkf2-rustc-1.91.0",
+   "/nix/store/bddh92w0q5gg7dp6cpj37pwsm9hsfh2g-cargo-1.91.0",
+   "/nix/store/dbpf1jxwng5xxzv6b22f6rpyfr8jql4l-ffmpeg-7.1.1-bin",
+   "/nix/store/js6sw8qil044k95rfnhx3fh4k60s37cx-ripgrep-15.1.0",
+   "/nix/store/n09ln26i6ryqb5lxr6lw0qnlzakmkl4h-nodejs-22.20.0",
+   "/nix/store/nz8hhl9ypzf7p8cdjrnvkla2g927xjl4-yt-dlp-2025.10.22"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/w457h91rdkv7rqblygqv3hi36gbcljp9-libiconv-109.100.2": {
+  "ca": null,
+  "closureSize": 1992288,
+  "deriver": "/nix/store/nv5ir7c96qj80fms2yfgmzhds0mmszmg-libiconv-109.100.2.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 1992288,
+  "references": [],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/wc0qqipds9g6dhvislm9f6rdil8clzff-python3.13-botocore-1.40.49": {
+  "ca": null,
+  "closureSize": 258788520,
+  "deriver": "/nix/store/mqyl5v757vnfm03p4lgbw67h0g9v8rz1-botocore.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 124465968,
+  "references": [
+   "/nix/store/6pp2az0zbdvxnrb2sq8g82l7a9hi7yg4-python3-3.13.9"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ },
+ "/nix/store/wjkn7wq8yblxbwmwz5280mc0nxjiqplq-jq-1.8.1-bin": {
+  "ca": null,
+  "closureSize": 671080,
+  "deriver": "/nix/store/gi3pyralpxfj5zj9xha345wmhzvpacpf-jq-1.8.1.drv",
+  "narHash": "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "narSize": 41936,
+  "references": [
+   "/nix/store/hhv9vsxfsc9mcgxc1v1jv1m2gys4jskw-oniguruma-6.9.10-lib"
+  ],
+  "registrationTime": 1764547200,
+  "signatures": [],
+  "ultimate": false
+ }
+}

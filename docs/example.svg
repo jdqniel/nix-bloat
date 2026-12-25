@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 424" width="900" height="424" role="img" aria-label="Largest packages in darwin-system-25.11.a1b2c3d">
+<style>text{font:13px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#191919}.title{font-size:17px;font-weight:600}.muted{fill:#666}.tick{font-size:11px;fill:#666}.surface{fill:#fff}.grid{stroke:#e7e7e7}.unique{fill:#257de0}.shared{fill:#c3c8cf}@media(prefers-color-scheme:dark){text{fill:#efefef}.muted,.tick{fill:#9c9c9c}.surface{fill:#191919}.grid{stroke:#303030}.unique{fill:#338ced}.shared{fill:#5a6068}}</style>
+<rect class="surface" width="900" height="424"/>
+<text class="title" x="24" y="34">Largest packages in darwin-system-25.11.a1b2c3d</text>
+<text class="muted" x="24" y="55">2.9 GiB in total. Bars show closure size; labels show unique size.</text>
+<rect class="unique" x="24" y="71" width="12" height="12" rx="2"/><text x="42" y="82">Unique: freed if removed</text>
+<rect class="shared" x="214" y="71" width="12" height="12" rx="2"/><text x="232" y="82">Shared: kept by something else</text>
+<line class="grid" x1="234.0" x2="234.0" y1="104" y2="384"/><text class="tick" text-anchor="middle" x="234.0" y="402.0">0 B</text>
+<line class="grid" x1="430.8" x2="430.8" y1="104" y2="384"/><text class="tick" text-anchor="middle" x="430.8" y="402.0">500 MiB</text>
+<line class="grid" x1="627.6" x2="627.6" y1="104" y2="384"/><text class="tick" text-anchor="middle" x="627.6" y="402.0">1000 MiB</text>
+<g><title>texlive-2025: 1.3 GiB unique, 105.0 MiB shared, 1.4 GiB closure</title><path class="unique" d="M234.0 110.0h520.7a0.0 0.0 0 0 1 0.0 0.0v16.0a0.0 0.0 0 0 1 -0.0 0.0h-520.7z"/><path class="shared" d="M756.7 110.0h35.3a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-35.3z"/></g>
+<text text-anchor="end" x="224.0" y="122.5">texlive-2025</text><text x="804.0" y="122.5">1.3 GiB</text>
+<g><title>awscli2-2.31.11: 257.9 MiB unique, 128.1 MiB shared, 386.0 MiB closure</title><path class="unique" d="M234.0 138.0h101.5a0.0 0.0 0 0 1 0.0 0.0v16.0a0.0 0.0 0 0 1 -0.0 0.0h-101.5z"/><path class="shared" d="M337.5 138.0h44.4a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-44.4z"/></g>
+<text text-anchor="end" x="224.0" y="150.5">awscli2-2.31.11</text><text x="393.9" y="150.5">257.9 MiB</text>
+<g><title>nodejs-22.20.0: 176.2 MiB unique, 50.4 MiB shared, 226.6 MiB closure</title><path class="unique" d="M234.0 166.0h69.3a0.0 0.0 0 0 1 0.0 0.0v16.0a0.0 0.0 0 0 1 -0.0 0.0h-69.3z"/><path class="shared" d="M305.3 166.0h13.8a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-13.8z"/></g>
+<text text-anchor="end" x="224.0" y="178.5">nodejs-22.20.0</text><text x="331.2" y="178.5">176.2 MiB</text>
+<g><title>git-2.51.2: 47.9 MiB unique, 192.8 MiB shared, 240.7 MiB closure</title><path class="unique" d="M234.0 194.0h18.9a0.0 0.0 0 0 1 0.0 0.0v16.0a0.0 0.0 0 0 1 -0.0 0.0h-18.9z"/><path class="shared" d="M254.9 194.0h69.9a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-69.9z"/></g>
+<text text-anchor="end" x="224.0" y="206.5">git-2.51.2</text><text x="336.7" y="206.5">47.9 MiB</text>
+<g><title>cargo-1.91.0: 33.7 MiB unique, 890.1 MiB shared, 923.8 MiB closure</title><path class="unique" d="M234.0 222.0h13.3a0.0 0.0 0 0 1 0.0 0.0v16.0a0.0 0.0 0 0 1 -0.0 0.0h-13.3z"/><path class="shared" d="M249.3 222.0h344.3a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-344.3z"/></g>
+<text text-anchor="end" x="224.0" y="234.5">cargo-1.91.0</text><text x="605.6" y="234.5">33.7 MiB</text>
+<g><title>yt-dlp-2025.10.22: 21.5 MiB unique, 177.5 MiB shared, 199.0 MiB closure</title><path class="unique" d="M234.0 250.0h8.5a0.0 0.0 0 0 1 0.0 0.0v16.0a0.0 0.0 0 0 1 -0.0 0.0h-8.5z"/><path class="shared" d="M244.5 250.0h63.9a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-63.9z"/></g>
+<text text-anchor="end" x="224.0" y="262.5">yt-dlp-2025.10.22</text><text x="320.3" y="262.5">21.5 MiB</text>
+<g><title>ripgrep-15.1.0: 5.6 MiB unique, 1.9 MiB shared, 7.5 MiB closure</title><path class="unique" d="M234.0 278.0h2.2a0.0 0.0 0 0 1 0.0 0.0v16.0a0.0 0.0 0 0 1 -0.0 0.0h-2.2z"/><path class="shared" d="M237.0 278.0h0.0a0.0 0.0 0 0 1 0.0 0.0v16.0a0.0 0.0 0 0 1 -0.0 0.0h-0.0z"/></g>
+<text text-anchor="end" x="224.0" y="290.5">ripgrep-15.1.0</text><text x="245.0" y="290.5">5.6 MiB</text>
+<g><title>jq-1.8.1: 686.1 KiB unique, 0 B shared, 686.1 KiB closure</title><path class="unique" d="M234.0 306.0h0.0a0.3 0.3 0 0 1 0.3 0.3v15.5a0.3 0.3 0 0 1 -0.3 0.3h-0.0z"/></g>
+<text text-anchor="end" x="224.0" y="318.5">jq-1.8.1</text><text x="242.3" y="318.5">686.1 KiB</text>
+<g><title>rustc-1.91.0: 0 B unique, 880.0 MiB shared, 880.0 MiB closure</title><path class="shared" d="M234.0 334.0h342.3a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-342.3z"/></g>
+<text text-anchor="end" x="224.0" y="346.5">rustc-1.91.0</text><text x="588.3" y="346.5">0 B</text>
+<g><title>python3-3.13.9: 0 B unique, 128.1 MiB shared, 128.1 MiB closure</title><path class="shared" d="M234.0 362.0h46.4a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-46.4z"/></g>
+<text text-anchor="end" x="224.0" y="374.5">python3-3.13.9</text><text x="292.4" y="374.5">0 B</text>
+</svg>
